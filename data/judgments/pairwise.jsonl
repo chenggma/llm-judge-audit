@@ -870,3 +870,4 @@
 {"pair_id": "p0068", "judge": "strong-oai", "order": "AB", "parsed": {"winner": "A", "confidence": 95}, "parse_ok": true, "raw": null}
 {"pair_id": "p0068", "judge": "strong-oai", "order": "BA", "parsed": {"winner": "B", "confidence": 95}, "parse_ok": true, "raw": null}
 {"pair_id": "p0069", "judge": "strong-oai", "order": "BA", "parsed": {"winner": "B", "confidence": 100}, "parse_ok": true, "raw": null}
+{"pair_id": "p0070", "judge": "strong-oai", "order": "AB", "parsed": null, "parse_ok": false, "raw": "{\"winner\": \"A\", \"confidence\":"}
